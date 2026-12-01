@@ -34,6 +34,12 @@ histórico coerente com esse gosto. 20% do histórico de cada usuário fica **es
 treino nem no vetor do usuário: serve para medir se o modelo "adivinha" esses filmes (aparecem com ✓ na interface).
 O catálogo usa só filmes com ≥ 10.000 votos (~10 mil filmes).
 
+## Base de dados
+
+O dataset **não** está versionado (45 MB). Baixe no Kaggle:
+[IMDb Movies by Year (1920–2026)](https://www.kaggle.com/datasets/raedaddala/imdb-movies-by-year-1920-2026)
+e salve o CSV na raiz do projeto com o nome `final_dataset.csv`.
+
 ## Rodando
 
 Requer Docker e Python 3.11+.
